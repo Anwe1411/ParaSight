@@ -1,0 +1,42 @@
+[
+  {
+    "id": "MS-901",
+    "date": "2026-05-10",
+    "weather": "Clear",
+    "windSpeed": 8,
+    "jumpHeight": 10000,
+    "landingAccuracy": 1.2,
+    "missionSuccess": true,
+    "parajumpersInvolved": ["PJ-101", "PJ-102", "PJ-104"]
+  },
+  {
+    "id": "MS-902",
+    "date": "2026-05-18",
+    "weather": "Overcast",
+    "windSpeed": 14,
+    "jumpHeight": 12500,
+    "landingAccuracy": 3.8,
+    "missionSuccess": true,
+    "parajumpersInvolved": ["PJ-101", "PJ-103", "PJ-106"]
+  },
+  {
+    "id": "MS-903",
+    "date": "2026-05-24",
+    "weather": "Gusty Winds",
+    "windSpeed": 22,
+    "jumpHeight": 15000,
+    "landingAccuracy": 8.5,
+    "missionSuccess": false,
+    "parajumpersInvolved": ["PJ-102", "PJ-103", "PJ-105"]
+  },
+  {
+    "id": "MS-904",
+    "date": "2026-05-28",
+    "weather": "Light Rain",
+    "windSpeed": 11,
+    "jumpHeight": 8000,
+    "landingAccuracy": 2.1,
+    "missionSuccess": true,
+    "parajumpersInvolved": ["PJ-101", "PJ-104", "PJ-106"]
+  }
+]

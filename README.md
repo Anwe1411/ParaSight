@@ -1,0 +1,2 @@
+# ParaSight
+ParaSight is a React.js and Firebase-based Parajumper Readiness and Jump Record Management System designed for parachute operations. It provides secure user authentication, MCPS and AHDP-specific dashboards, jump record management, operational analytics, reporting, and interactive data visualization. The platform centralizes parachute deployment data and delivers actionable insights through dashboards, performance metrics, and AI-assisted safety analysis to support efficient operational decision-making.

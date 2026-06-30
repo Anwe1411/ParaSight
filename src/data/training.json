@@ -1,0 +1,72 @@
+[
+  {
+    "id": "TR-501",
+    "parajumperId": "PJ-101",
+    "date": "2026-05-28",
+    "trainingHours": 6,
+    "cardioScore": 98,
+    "strengthScore": 94,
+    "enduranceScore": 95,
+    "recoveryDays": 1
+  },
+  {
+    "id": "TR-502",
+    "parajumperId": "PJ-101",
+    "date": "2026-05-24",
+    "trainingHours": 4,
+    "cardioScore": 95,
+    "strengthScore": 92,
+    "enduranceScore": 96,
+    "recoveryDays": 2
+  },
+  {
+    "id": "TR-503",
+    "parajumperId": "PJ-102",
+    "date": "2026-05-27",
+    "trainingHours": 5,
+    "cardioScore": 90,
+    "strengthScore": 86,
+    "enduranceScore": 88,
+    "recoveryDays": 1
+  },
+  {
+    "id": "TR-504",
+    "parajumperId": "PJ-103",
+    "date": "2026-05-29",
+    "trainingHours": 3,
+    "cardioScore": 72,
+    "strengthScore": 80,
+    "enduranceScore": 75,
+    "recoveryDays": 3
+  },
+  {
+    "id": "TR-505",
+    "parajumperId": "PJ-104",
+    "date": "2026-05-26",
+    "trainingHours": 8,
+    "cardioScore": 94,
+    "strengthScore": 90,
+    "enduranceScore": 92,
+    "recoveryDays": 1
+  },
+  {
+    "id": "TR-506",
+    "parajumperId": "PJ-105",
+    "date": "2026-05-25",
+    "trainingHours": 2,
+    "cardioScore": 60,
+    "strengthScore": 65,
+    "enduranceScore": 58,
+    "recoveryDays": 4
+  },
+  {
+    "id": "TR-507",
+    "parajumperId": "PJ-106",
+    "date": "2026-05-28",
+    "trainingHours": 5,
+    "cardioScore": 84,
+    "strengthScore": 86,
+    "enduranceScore": 85,
+    "recoveryDays": 2
+  }
+]

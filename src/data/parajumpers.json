@@ -1,0 +1,74 @@
+[
+  {
+    "id": "PJ-101",
+    "name": "Capt. Arjun Singh",
+    "age": 32,
+    "height": 185,
+    "weight": 84,
+    "experienceYears": 9,
+    "totalJumps": 342,
+    "injuryHistory": "None",
+    "fitnessScore": 96,
+    "readinessStatus": "Ready"
+  },
+  {
+    "id": "PJ-102",
+    "name": "Sgt. Priya Sharma",
+    "age": 28,
+    "height": 172,
+    "weight": 68,
+    "experienceYears": 5,
+    "totalJumps": 184,
+    "injuryHistory": "L-Ankle Sprain (2025)",
+    "fitnessScore": 88,
+    "readinessStatus": "Ready"
+  },
+  {
+    "id": "PJ-103",
+    "name": "Staff Sgt. Vikram Patel",
+    "age": 35,
+    "height": 190,
+    "weight": 92,
+    "experienceYears": 11,
+    "totalJumps": 412,
+    "injuryHistory": "Lumbar Strain (2024)",
+    "fitnessScore": 76,
+    "readinessStatus": "Watch"
+  },
+  {
+    "id": "PJ-104",
+    "name": "Sgt. Ananya Reddy",
+    "age": 24,
+    "height": 178,
+    "weight": 76,
+    "experienceYears": 2,
+    "totalJumps": 68,
+    "injuryHistory": "None",
+    "fitnessScore": 92,
+    "readinessStatus": "Ready"
+  },
+  {
+    "id": "PJ-105",
+    "name": "Lt. Neha Kapoor",
+    "age": 30,
+    "height": 175,
+    "weight": 70,
+    "experienceYears": 7,
+    "totalJumps": 254,
+    "injuryHistory": "R-Shoulder Subluxation (2025)",
+    "fitnessScore": 62,
+    "readinessStatus": "Restricted"
+  },
+  {
+    "id": "PJ-106",
+    "name": "Sgt. Rohit Mehra",
+    "age": 27,
+    "height": 180,
+    "weight": 80,
+    "experienceYears": 4,
+    "totalJumps": 125,
+    "injuryHistory": "None",
+    "fitnessScore": 85,
+    "readinessStatus": "Ready"
+  }
+]
